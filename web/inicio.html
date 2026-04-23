@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta charset="UTF-8">
+        <title>Sistema Escolar</title>
+        <link href="css/Style.css" rel="stylesheet" type="text/css"/>
+    </head>
+    <body>
+
+        <div class="layout">
+
+            <aside class="sidebar">
+                <h2>CETAC 12</h2>
+                <a href="index.html">Inicio</a>
+            </aside>
+
+            <main class="main">
+
+                <div class="card">
+                    <h2>Agregar Alumno</h2>
+
+                    <input type="text" id="nombre" placeholder="Nombre">
+                    <input type="number" id="u1" placeholder="Unidad 1">
+                    <input type="number" id="u2" placeholder="Unidad 2">
+                    <input type="number" id="u3" placeholder="Unidad 3">
+                    <select id="grupo">
+                        <option value="">Grupo</option>
+                        <option value="A">Grupo A</option>
+                        <option value="B">Grupo B</option>
+                        <option value="C">Grupo C</option>
+                    </select>
+
+                    <button onclick="guardar()">Guardar</button>
+                </div>
+
+                <div class="card">
+                    <h2>Lista</h2>
+
+                    <select onchange="filtrar(this.value)">
+                        <option value="todos">Todos</option>
+                        <option value="A">Grupo A</option>
+                        <option value="B">Grupo B</option>
+                        <option value="C">Grupo C</option>
+                    </select>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Nombre</th>
+                                <th>U1</th>
+                                <th>U2</th>
+                                <th>U3</th>
+                                <th>Promedio</th>
+                                <th>Grupo</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tabla"></tbody>
+                    </table>
+
+                    <h3 id="promedio">Promedio: 0</h3>
+                </div>
+
+            </main>
+
+        </div>
+        <script src="js/alumnos.js" type="text/javascript"></script>
+    </body>
+</html>
